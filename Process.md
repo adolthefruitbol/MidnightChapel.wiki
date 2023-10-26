@@ -18,7 +18,7 @@ First, I began with figuring out the metrics for the Quake engine.
 
 # Playtest
 ## First Playtest
-<br /> TODO: Add screenshot.
+<br /> **TO DO:** Add screenshot.
 ## Second Playtest
 <br /> - Player got stuck in spawnpoint in rocky outside terrain.
 <br /> - The scale in some areas (Grand Hall + Red Room) maybe being too much.
