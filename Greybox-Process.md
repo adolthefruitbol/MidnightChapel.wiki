@@ -8,7 +8,7 @@
 
 
 
-# Blockout Process
+# Blockout
 
 First, I began with figuring out the metrics for the Quake engine.
 <br /> After I did that, I began creating the basic shape of the exteriors (walls, floors, etc.)
