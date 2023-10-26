@@ -1,4 +1,4 @@
-## Preproduction
+# Preproduction
 <br /> First I gathered inspiration from .WADS I found across the internet.
 <br /> **TO DO:** Add image of .WADS
 <br /> After I found inspiration I decided on theme. I was going to make a gothic vampire estate.
@@ -8,7 +8,7 @@
 
 
 
-## Blockout Process
+# Blockout Process
 
 First, I began with figuring out the metrics for the Quake engine.
 <br /> After I did that, I began creating the basic shape of the exteriors (walls, floors, etc.)
@@ -16,8 +16,8 @@ First, I began with figuring out the metrics for the Quake engine.
 <br /> I then added spawnpoints for deathmatch players.
 <br /> **TO DO:** Add voiceover video of greybox
 
-##Playtest
-#First Playtest
+# Playtest
+## First Playtest
 
 <br /> TODO: Add screenshot.
 #Second Playtest
