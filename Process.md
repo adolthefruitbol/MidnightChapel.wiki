@@ -17,5 +17,7 @@ First, I began with figuring out the metrics for the Quake engine.
 <br /> **TO DO:** Add voiceover video of greybox
 
 ## Up Next
-<br /> Adding weapon types
-<br /> Refining space
+<br /> Adding weapon types + Spawnpoints + playtesting
+<br /> Refine geometry + fix up skybox
+<br /> add Textures
+<br /> add lighting
