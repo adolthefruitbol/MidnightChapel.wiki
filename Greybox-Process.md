@@ -14,13 +14,11 @@ First, I began with figuring out the metrics for the Quake engine.
 <br /> After I did that, I began creating the basic shape of the exteriors (walls, floors, etc.)
 <br /> Once I figured out the metrics and created the shape of the map, I figured out covers and where to place them.
 <br /> I then added spawnpoints for deathmatch players.
-<br /> **TO DO:** Add voiceover video of greybox
 
 [![Midnight Chapel](https://markdown-videos-api.jorgenkh.no/url?url=https%3A%2F%2Fyoutu.be%2FKXcP-E7XNBY%3Fsi%3DktYveP1tgvTIabc2)](https://youtu.be/KXcP-E7XNBY?si=ktYveP1tgvTIabc2)
 
 # Playtest
 ## First Playtest
-<br /> **TO DO:** Add screenshot.
 ![alt text](https://github.com/adolthefruitbol/MidnightChapel/blob/main/Midnightgreybox.png)
 
 ## Second Playtest
