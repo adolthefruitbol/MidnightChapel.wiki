@@ -11,13 +11,26 @@
 ## Blockout Process
 
 First, I began with figuring out the metrics for the Quake engine.
-<br /> After I did that, I began creating the basic shape of the exteriors (walls, floors, etc)
+<br /> After I did that, I began creating the basic shape of the exteriors (walls, floors, etc.)
 <br /> Once I figured out the metrics and created the shape of the map, I figured out covers and where to place them.
-<br /> I then added spawnpoints for deathmatch players
+<br /> I then added spawnpoints for deathmatch players.
 <br /> **TO DO:** Add voiceover video of greybox
 
-## Up Next
-<br /> Adding weapon types + Spawnpoints + playtesting
-<br /> Refine geometry + fix up skybox
-<br /> add Textures
-<br /> add lighting
+##Playtest
+#First Playtest
+
+<br /> TODO: Add screenshot.
+#Second Playtest
+<br /> - Player got stuck in spawnpoint in rocky outside terrain.
+<br /> - The scale in some areas (Grand Hall + Red Room) maybe being too much.
+<br /> - Player can climb out of sniper's nest.
+<br /> - Add way more pickups and weapons.
+<br /> - Maybe add one or two more spawners.
+<br /> - Adjust height to green wall barriers outside.
+<br /> - Add more cover in outside terrain area.
+<br /> - Make stairway in small room not as cramped. Elevator?
+<br /> - Continue improving geometry.
+<br /> TODO: Add screenshot of after.
+
+# Up Next
+<br /> Iterate second playtest critiques.
