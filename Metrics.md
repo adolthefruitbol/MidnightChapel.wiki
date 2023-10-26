@@ -1,4 +1,4 @@
-<br /> **This is a work in progress**
+**This is a work in progress**
 * Minimum path width - 3-4u
 * Half cover height - 2u
 * Full cover height - 4u
