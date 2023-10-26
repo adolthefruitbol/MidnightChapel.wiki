@@ -1,4 +1,4 @@
-## Grid 16
+**Grid 16**
 
 <br /> This is a work in progress
 * Minimum path width - 3-4u
