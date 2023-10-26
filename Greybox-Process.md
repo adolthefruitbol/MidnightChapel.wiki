@@ -21,6 +21,8 @@ First, I began with figuring out the metrics for the Quake engine.
 # Playtest
 ## First Playtest
 <br /> **TO DO:** Add screenshot.
+![alt text](https://github.com/adolthefruitbol/MidnightChapel/blob/main/Midnightgreybox.png)
+
 ## Second Playtest
 <br /> - Player got stuck in spawnpoint in rocky outside terrain.
 <br /> - The scale in some areas (Grand Hall + Red Room) maybe being too much.
