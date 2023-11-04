@@ -2,7 +2,7 @@
 # First Playtest
 ![alt text](https://github.com/adolthefruitbol/MidnightChapel/blob/main/Midnightgreybox.png)
 
-## Second Playtest
+# Second Playtest
 <br /> - Player got stuck in spawnpoint in rocky outside terrain.
 <br /> - The scale in some areas (Grand Hall + Red Room) maybe being too much.
 <br /> - Player can climb out of sniper's nest.
