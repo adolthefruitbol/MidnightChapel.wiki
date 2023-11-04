@@ -1,4 +1,3 @@
-# Welcome
 **Welcome to the MidnightChapel wiki!**
 
 This is my first level designed in Quake. 
