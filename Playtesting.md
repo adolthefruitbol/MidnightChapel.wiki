@@ -1,5 +1,5 @@
-# Playtest
-## First Playtest
+
+# First Playtest
 ![alt text](https://github.com/adolthefruitbol/MidnightChapel/blob/main/Midnightgreybox.png)
 
 ## Second Playtest
@@ -14,5 +14,5 @@
 <br /> - Continue improving geometry.
 <br /> TODO: Add screenshot of after.
 
-## Third Playtest
+# Third Playtest
 
