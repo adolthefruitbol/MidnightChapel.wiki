@@ -1,5 +1,5 @@
 **This is a work in progress**
-* Minimum path width - 3-4u
+* Minimum path width - 3u
 * Half cover height - 2u
 * Full cover height - 4u
 * Easy jump height - 1u
