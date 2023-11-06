@@ -1,10 +1,11 @@
 # Preproduction
 <br /> First I gathered inspiration from .WADS I found across the internet.
 
-![WAD ref](file:///C:/Users/adell/OneDrive/Desktop/WADRefNames.png)
+![WAD ref](https://github.com/adolthefruitbol/MidnightChapel/blob/main/images/WADRefNames.png)
 <br /> After I found inspiration I decided on theme. I was going to make a gothic vampire estate.
 <br /> From there, I started sketching layouts. I began with creating a parti to figure out the shape, then a bubble diagram to decide rooms, and then lastly designed the complete layout.
-<br /> **TO DO:** Add image of LAYOUT 
+
+![LayoutConcept](https://github.com/adolthefruitbol/MidnightChapel/blob/main/images/Midnight%20Chapel.jpg)
 
 
 
