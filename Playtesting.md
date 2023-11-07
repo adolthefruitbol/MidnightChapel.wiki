@@ -43,7 +43,8 @@
 <br /> - Fixed ledge overhang that was letting players escape.
 <br /> - Clip brush on staircase improved.
 <br /> - Lighting in courtyard fixed.
-**TODO: Add image from final video**
+
+![Playtest3](https://github.com/adolthefruitbol/MidnightChapel/blob/main/images/Playtest3.png)
 
 ## Data Visualizations
 I worked on collecting data from playtesters to keep track of how my game development was progressing.
