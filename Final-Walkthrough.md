@@ -11,5 +11,7 @@
 
 ![BeautyShot2](https://github.com/adolthefruitbol/MidnightChapel/blob/main/images/Beautyshot2.png)
 
+***
+
 ![TopDown](https://github.com/adolthefruitbol/MidnightChapel/blob/main/images/Topdownview.png)
 _Final Layout_
