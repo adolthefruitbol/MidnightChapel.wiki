@@ -47,6 +47,9 @@
 
 ## Data Visualizations
 I worked on collecting data from playtesters to keep track of how my game development was progressing.
+
+***
+
 ![Enjoyment](https://github.com/adolthefruitbol/MidnightChapel/blob/main/images/EnjoymentPlaytest.png)
 ![Corridor](https://github.com/adolthefruitbol/MidnightChapel/blob/main/images/CorridorPlaytest.png)
 ![Cover](https://github.com/adolthefruitbol/MidnightChapel/blob/main/images/CoverPlaytest.png)
